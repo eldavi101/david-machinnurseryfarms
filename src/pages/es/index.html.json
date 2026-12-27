@@ -1,7 +1,7 @@
 {
-  "title": "Vivero de Plantas | Machin Nursery Farms Homestead Florida",
-  "description": "Vivero familiar en Homestead, Florida desde 2004. Plantas tropicales, árboles, flores y servicios mayoristas. El mejor vivero de plantas cerca de ti.",
-  "main": "<main id=\"main-content\">\n    <section class=\"hero\">\n      <div class=\"container hero-grid\">\n        <div>\n          <p class=\"eyebrow\">Negocio familiar desde 2004</p>\n          <h1>Vivero de Plantas en Homestead, Florida</h1>\n          <p class=\"lead\">Ayudamos a propietarios, paisajistas y contratistas a encontrar plantas tropicales que prosperen en el clima del sur de Florida. Ofrecemos recomendaciones prácticas, stock saludable y apoyo de un equipo que trabaja con estas plantas cada día.</p>\n          <div class=\"hero-actions\">\n            <a class=\"btn\" href=\"/es/contacto.html\">Solicitar disponibilidad</a>\n            <a class=\"btn btn-secondary\" href=\"/es/plantas.html\">Explorar plantas</a>\n          </div>\n        </div>\n        <div class=\"hero-media\">\n          <img class=\"hero-visual\"\n               src=\"/assets/images/nursery.png\"\n               alt=\"Filas de plantas tropicales en vivero\" width=\"760\" height=\"520\" loading=\"eager\" data-fallback-src=\"/assets/images/logo.png\">\n        </div>\n      </div>\n    </section>\n\n    <section class=\"container section\" id=\"about\">\n      <h2>¿Qué hace que un vivero sea confiable para proyectos en el sur de Florida?</h2>\n      <p>Las recomendaciones confiables surgen de adaptar el comportamiento de las plantas a las condiciones locales, no de seguir listas genéricas. La tolerancia al calor, la resiliencia a tormentas y el hábito de crecimiento afectan directamente el éxito del paisajismo a largo plazo. Priorizamos especies que funcionan consistentemente en el clima de Homestead, luego guiamos a los clientes en la elección de espaciado, riego y poda que sostengan un crecimiento saludable.</p>\n    </section>\n\n    <section class=\"container section alt\" id=\"servicios\">\n      <h2>¿Cuáles son las plantas de seto y privacidad más solicitadas en Homestead?</h2>\n      <p>Clusia, Podocarpus y Cocoplum se mantienen como opciones principales porque equilibran privacidad, estructura visual y cuidado manejable. Cada especie se desempeña diferente según la exposición solar y condiciones del suelo, así que comparamos velocidad de establecimiento, tamaño maduro y requisitos de mantenimiento antes de recomendar un diseño. Esto reduce reemplazos costosos y crea pantallas de privacidad que permanecen atractivas.</p>\n    </section>\n\n    <section class=\"container section\" id=\"productos\">\n      <h2>¿Cómo apoyamos tanto a propietarios como a equipos profesionales de paisajismo?</h2>\n      <p>Los propietarios típicamente necesitan orientación clara sobre selección de plantas y opciones prácticas para principiantes, mientras que los profesionales necesitan disponibilidad confiable de inventario y coordinación eficiente de logística. Servimos ambos tipos de clientes organizando nuestro stock por categoría, confirmando disponibilidad antes de fechas límite de proyecto y proporcionando expectativas de cuidado regional detalladas. Este enfoque mantiene proyectos profesionales en horario.</p>\n    </section>\n\n    <section class=\"container section alt\" id=\"galeria\"><h2>Visita nuestro vivero y conoce nuestras plantas</h2><p>Explora nuestra selección de plantas tropicales y recibe orientación en inglés o español. Consulta fotografías del vivero y contáctanos para confirmar disponibilidad antes de tu visita.</p><p><a class=\"btn\" href=\"/es/galeria.html\">Ver fotografías</a></p></section>\n\n    <section class=\"container section\" id=\"contacto\">\n      <h2>¿Qué información deben preparar los clientes antes de solicitar precios mayoristas?</h2>\n      <p>Las solicitudes más valiosas incluyen nombres específicos de plantas, tamaños de macetas necesarios, cantidades estimadas y tu cronograma preferido de entrega o recogida. Proporcionar este detalle nos ayuda a confirmar rápidamente niveles de stock, sugerir alternativas si es necesario y estimar costos de proyecto con precisión. Para pedidos recurrentes, compartir expectativas de volumen mensual típico también ayuda a optimizar planificación de inventario.</p>\n    </section>\n\n    <section class=\"container section alt\">\n      <h2>¿Cómo pueden los propietarios mejorar significativamente las tasas de supervivencia de plantas después de la compra?</h2>\n      <p>La supervivencia temprana depende principalmente de consistencia en riego, profundidad correcta de plantación y evaluación realista de exposición solar antes de plantar. Recomendamos inspeccionar el drenaje del suelo antes de la instalación, establecer un horario de riego estable durante el período de establecimiento y ajustar fertilización según las necesidades específicas de cada especie. Estas prácticas fundamentales previenen patrones de estrés comunes.</p>\n    </section>\n  </main>",
+  "title": "Vivero en Homestead, FL | Machin Nursery Farms",
+  "description": "Compra setos, plantas tropicales y árboles en Homestead, FL. Consulta precios al público o al por mayor, envía tu lista por WhatsApp y ubica el vivero.",
+  "main": "<main id=\"main-content\">\n<section class=\"hero\"><div class=\"container hero-grid\"><div><p class=\"eyebrow\">Vivero familiar desde 2004</p><h1>Vivero en Homestead, FL</h1><p>Setos, plantas tropicales y árboles al público y al por mayor.</p><div class=\"hero-actions\"><a class=\"btn\" href=\"tel:+{{RETAIL}}\">{{CALL}} {{RETAIL_DISPLAY}}</a><a class=\"btn btn-secondary\" href=\"{{WA_LINK}}\">WhatsApp</a></div><p><a href=\"/es/plantas.html\">Ver plantas</a></p><p><strong>{{SHOP}}</strong> · <a href=\"{{RETAIL_MAP}}\">{{RETAIL_ADDRESS}} · Google Maps</a><br>Lun–sáb 7 AM–5 PM · Dom 8 AM–4 PM</p></div><div class=\"hero-media\"><picture><source media=\"(max-width: 600px)\" srcset=\"/assets/images/nursery-mobile.webp\" width=\"432\" height=\"384\"><img class=\"hero-visual\" src=\"/assets/images/nursery.webp\" width=\"577\" height=\"800\" fetchpriority=\"high\" alt=\"Equipo del vivero cuidando las plantas\"></picture></div></div></section><section class=\"container section\"><h2>Setos de privacidad</h2><div class=\"cards hedges\"><article class=\"card\"><img src=\"/assets/images/clusia.webp\" alt=\"Clusia\" width=\"600\" height=\"800\" loading=\"lazy\"><h3><a href=\"/es/setos-clusia-homestead.html\">Clusia</a></h3><p>Hojas anchas para un seto profundo</p></article><article class=\"card\"><img src=\"/assets/images/podocarpus.webp\" alt=\"Podocarpus\" width=\"591\" height=\"373\" loading=\"lazy\"><h3><a href=\"/es/setos-podocarpus-homestead.html\">Podocarpus</a></h3><p>Follaje fino para una hilera formal</p></article><article class=\"card\"><img src=\"/assets/images/cocoplum.webp\" alt=\"Cocoplum\" width=\"600\" height=\"800\" loading=\"lazy\"><h3><a href=\"/es/setos-cocoplum-homestead.html\">Cocoplum</a></h3><p>Variedades costeras bajas o de interior altas</p></article></div></section>\n<section class=\"container section\"><h2>Plantas tropicales y árboles</h2><p>Para un patio con sombra, envíanos una foto y las horas de sol directo. Para un árbol, mide la distancia al techo y al tendido eléctrico.</p><a href=\"/es/plantas.html\">Elegir plantas</a></section>\n<section class=\"container section\"><h2>Paisajistas y contratistas</h2><p>Envía especies, tamaños, cantidades, ciudad y fecha deseada. Te confirmaremos precios y disponibilidad.</p><p><a href=\"/es/vivero-mayorista-homestead.html\">Cómo pedir una cotización mayorista</a></p><p>{{WHOLESALE_ADDRESS}} · <a href=\"tel:+{{WHOLESALE}}\">{{WHOLESALE_DISPLAY}}</a></p></section>\n<section class=\"container section\"><h2>Entrega e instalación</h2><p>Envíanos la dirección, la lista de plantas y el ancho del portón. Revisaremos el acceso, las opciones de entrega, el costo de instalación y las fechas para tu proyecto.</p><a href=\"/es/servicios.html\">Planificar entrega</a></section>\n<section class=\"container section\"><h2>Visita el vivero</h2><img src=\"/assets/images/nursery-01.jpg\" alt=\"Plantas en el vivero\" width=\"180\" height=\"135\" loading=\"lazy\"><img src=\"/assets/images/nursery-02.jpg\" alt=\"Selección de plantas tropicales\" width=\"180\" height=\"135\" loading=\"lazy\"><img src=\"/assets/images/nursery-03.jpg\" alt=\"Plantas y árboles del vivero\" width=\"180\" height=\"135\" loading=\"lazy\"><p><strong>{{SHOP}}</strong> · <a href=\"{{RETAIL_MAP}}\">{{RETAIL_ADDRESS}} · Google Maps</a><br>Lun–sáb 7 AM–5 PM · Dom 8 AM–4 PM</p><a href=\"/es/galeria.html\">Más fotos</a> · <a href=\"/es/contacto.html\">Contacto</a></section>\n</main>",
   "schema": [
     {
       "@context": "https://schema.org",
@@ -10,10 +10,6 @@
       "url": "https://www.machinnurseryfarms.com/",
       "logo": "https://www.machinnurseryfarms.com/assets/images/logo.png",
       "email": "{{EMAIL}}",
-      "sameAs": [
-        "https://www.facebook.com/MachinNurseryFarms",
-        "https://www.instagram.com/machin_nursery_farms"
-      ],
       "@id": "https://www.machinnurseryfarms.com/#organization"
     },
     {
@@ -22,21 +18,17 @@
       "@id": "https://www.machinnurseryfarms.com/#main-location",
       "name": "Machin Nursery Farms",
       "url": "https://www.machinnurseryfarms.com/",
-      "telephone": "+1-786-992-6153",
+      "telephone": "+{{RETAIL}}",
       "email": "{{EMAIL}}",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "30760 SW 212 Ave",
+        "streetAddress": "{{RETAIL_STREET}}",
         "addressLocality": "Homestead",
         "addressRegion": "FL",
-        "postalCode": "33030",
+        "postalCode": "{{RETAIL_ZIP}}",
         "addressCountry": "US"
       },
-      "openingHours": "Mo-Sa 07:00-17:00,Su 08:00-16:00",
-      "sameAs": [
-        "https://www.facebook.com/MachinNurseryFarms",
-        "https://www.instagram.com/machin_nursery_farms"
-      ]
+      "openingHours": "{{HOURS}}"
     },
     {
       "@context": "https://schema.org",
@@ -44,14 +36,14 @@
       "@id": "https://www.machinnurseryfarms.com/#branch-162nd",
       "name": "Machin Nursery Farms - SW 162nd Ave",
       "url": "https://www.machinnurseryfarms.com/contact.html",
-      "telephone": "+1-305-248-8791",
+      "telephone": "+{{WHOLESALE}}",
       "email": "{{EMAIL}}",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "26001 SW 162nd Ave",
+        "streetAddress": "{{WHOLESALE_STREET}}",
         "addressLocality": "Homestead",
         "addressRegion": "FL",
-        "postalCode": "33031",
+        "postalCode": "{{WHOLESALE_ZIP}}",
         "addressCountry": "US"
       },
       "branchOf": {
@@ -63,8 +55,8 @@
       "@type": "WebPage",
       "@id": "https://www.machinnurseryfarms.com/es/#webpage",
       "url": "https://www.machinnurseryfarms.com/es/",
-      "name": "Vivero de Plantas | Machin Nursery Farms Homestead Florida",
-      "description": "Vivero familiar en Homestead, Florida desde 2004. Plantas tropicales, árboles, flores y servicios mayoristas. El mejor vivero de plantas cerca de ti.",
+      "name": "Vivero en Homestead, FL | Machin Nursery Farms",
+      "description": "Compra setos, plantas tropicales y árboles en Homestead, FL. Consulta precios al público o al por mayor, envía tu lista por WhatsApp y ubica el vivero.",
       "inLanguage": "es",
       "publisher": {
         "@id": "https://www.machinnurseryfarms.com/#organization"

@@ -6,9 +6,9 @@ function runForm({ lang = 'en', channel = 'whatsapp', valid = true } = {}) {
   let submit, destination;
   const status = { textContent: '' }, fallback = { hidden: true };
   const form = { dataset: { email: 'owner@example.com', whatsapp: '17869926153' }, addEventListener: (_, handler) => { submit = handler; }, reportValidity: () => valid };
-  const fields = { name: '<script>& María', email: 'visitor@example.com', phone: '', type: 'Wholesale', message: 'Clusia & Cocoplum\n20 plants?', channel };
+  const fields = { name: '<script>& María', email: 'visitor@example.com', phone: '5551234567', city: 'Miami', type: 'Wholesale', message: 'Clusia & Cocoplum\n20 plants?', channel };
   vm.runInNewContext(fs.readFileSync('main.js', 'utf8'), {
-    document: { documentElement: { lang, classList: { add() {} } }, querySelectorAll: () => [], getElementById: () => null, querySelector: selector => ({ '#inquiry-form': form, '#inquiry-status': status, '#inquiry-open': fallback })[selector] },
+    document: { addEventListener() {}, documentElement: { lang, classList: { add() {} } }, querySelectorAll: () => [], getElementById: () => null, querySelector: selector => ({ '#inquiry-form': form, '#inquiry-status': status, '#inquiry-open': fallback })[selector] },
     FormData: class { get(key) { return fields[key]; } },
     window: { open: url => { destination = url; }, location: { set href(url) { destination = url; } } },
   });
@@ -17,6 +17,7 @@ function runForm({ lang = 'en', channel = 'whatsapp', valid = true } = {}) {
 }
 test('WhatsApp preserves customer input and requires sending in the app', () => {
   const result = runForm(), url = new URL(result.destination);
+  assert.match(url.searchParams.get('text'), /City: Miami/);
   assert.equal(url.origin, 'https://wa.me');
   assert.equal(url.pathname, '/17869926153');
   assert.match(url.searchParams.get('text'), /<script>& María/);

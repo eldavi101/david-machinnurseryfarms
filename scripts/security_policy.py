@@ -14,11 +14,11 @@ def policy(script_hash, inline_scripts=(), analytics=False, extra_hashes=()):
     scripts = [f"'{value}'" for value in (script_hash, *extra_hashes)] + [f"'{digest(s.encode('utf-8'))}'" for s in inline_scripts]
     if analytics:
         scripts.append("https://www.googletagmanager.com")
-    connections = "'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com" if analytics else "'self'"
+    connections = "'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com" if analytics else "'self'"
     return "; ".join([
         "default-src 'none'", "base-uri 'none'", "object-src 'none'",
         "script-src " + " ".join(dict.fromkeys(scripts)), "script-src-attr 'none'",
-        "style-src 'self'", "style-src-attr 'none'", "img-src 'self'",
+        "style-src 'self'", "style-src-attr 'none'", "img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com" if analytics else "img-src 'self'",
         "font-src 'self'", "connect-src " + connections, "frame-src 'none'",
         "worker-src 'none'", "manifest-src 'self'", "form-action 'none'",
         "upgrade-insecure-requests",

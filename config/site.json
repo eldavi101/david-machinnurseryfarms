@@ -2,7 +2,18 @@
   "url": "https://www.machinnurseryfarms.com",
   "name": "Machin Nursery Farms",
   "email": "machindavid2@gmail.com",
-  "whatsapp": "17869926153",
   "analytics_id": "",
-  "bing_verification": ""
+  "bing_verification": "",
+  "google_verification": "",
+  "retail": {
+    "phone": "17869926153",
+    "street": "30760 SW 212 Ave",
+    "zip": "33030",
+    "hours": "Mo-Sa 07:00-17:00,Su 08:00-16:00"
+  },
+  "wholesale": {
+    "phone": "13052488791",
+    "street": "26001 SW 162nd Ave",
+    "zip": "33031"
+  }
 }

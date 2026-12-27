@@ -1,7 +1,7 @@
 {
-  "title": "Gallery | Machin Nursery Farms - Tropical Plants and Nursery",
-  "description": "Explore photos of tropical plants and nursery facilities at Machin Nursery Farms in Homestead, Florida. Contact us for plant availability.",
-  "main": "<main id=\"main-content\"><nav class=\"container breadcrumbs\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Gallery</span></nav>\n    <section class=\"hero\">\n      <div class=\"container\">\n        <h1>Machin Nursery Farms Gallery</h1>\n        <p class=\"lead\">View photos of our tropical plant inventory, nursery facilities in South Florida.</p>\n      </div>\n    </section>\n\n    <section class=\"container section\">\n      <h2>Tropical Plant Inventory</h2>\n      <p>Our retail nursery features a curated selection of tropical plants, privacy hedges, and ornamental trees adapted to South Florida climate. Visit to explore live plant specimens, discuss species options with our team, and select plants for your landscaping project.</p>\n    </section>\n\n    <section class=\"container section alt\">\n      <h2>Support for Your Landscape Project</h2>\n      <p>Explore photographs of the nursery and its plants. Contact our team to discuss plant selection, delivery, or installation for your project.</p>\n    </section>\n\n    <section class=\"container section\">\n      <h2>Visit Our Nursery</h2>\n      <p>To see our complete plant inventory in person, visit our main retail location during business hours. Our team can provide hands-on recommendations, explain specific plant characteristics, and help you select the right specimens for your yard or landscape project.</p>\n      <p><strong>Main Location:</strong> 30760 SW 212 Ave, Homestead, FL 33030<br>\n      <strong>Hours:</strong> Monday–Saturday, 7:00 AM–5:00 PM; Sunday, 8:00 AM–4:00 PM</p>\n    </section>\n  <section class=\"container section\"><h2>Nursery photographs</h2><div class=\"cards gallery-grid\"><figure class=\"card\"><img src=\"/assets/images/nursery-01.jpg\" alt=\"Plants at the nursery\" width=\"640\" height=\"480\" loading=\"lazy\" decoding=\"async\"><figcaption>Plants at the nursery</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-02.jpg\" alt=\"Tropical plant selection\" width=\"640\" height=\"480\" loading=\"lazy\" decoding=\"async\"><figcaption>Tropical plant selection</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-03.jpg\" alt=\"Nursery plants and trees\" width=\"640\" height=\"480\" loading=\"lazy\" decoding=\"async\"><figcaption>Nursery plants and trees</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-04.jpg\" alt=\"Ornamental plants\" width=\"640\" height=\"480\" loading=\"lazy\" decoding=\"async\"><figcaption>Ornamental plants</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-05.jpg\" alt=\"Nursery plant varieties\" width=\"640\" height=\"480\" loading=\"lazy\" decoding=\"async\"><figcaption>Nursery plant varieties</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-06.jpg\" alt=\"Plants at the nursery\" width=\"640\" height=\"480\" loading=\"lazy\" decoding=\"async\"><figcaption>Plants at the nursery</figcaption></figure></div></section></main>",
+  "title": "Nursery Photos | Homestead, FL",
+  "description": "See photos from Machin Nursery Farms in Homestead, FL. Call to check plant availability and plan your visit to the retail nursery.",
+  "main": "<main id=\"main-content\"><nav class=\"container breadcrumbs\" aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Gallery</span></nav>\n    <section class=\"hero\">\n      <div class=\"container\">\n        <h1>Machin Nursery Farms Gallery</h1>\n        <p class=\"lead\">View photos of our tropical plant inventory, nursery facilities in South Florida.</p>\n      </div>\n    </section>\n\n    <section class=\"container section\">\n      <h2>Tropical Plant Inventory</h2>\n      <p>Our retail nursery features a curated selection of tropical plants, privacy hedges, and ornamental trees adapted to South Florida climate. Visit to explore live plant specimens, discuss species options with our team, and select plants for your landscaping project.</p>\n    </section>\n\n    <section class=\"container section alt\">\n      <h2>Support for Your Landscape Project</h2>\n      <p>Explore photographs of the nursery and its plants. Contact our team to discuss plant selection, delivery, or installation for your project.</p>\n    </section>\n\n    <section class=\"container section\">\n      <h2>Visit Our Nursery</h2>\n      <p>To see our complete plant inventory in person, visit our main retail location during business hours. Our team can provide hands-on recommendations, explain specific plant characteristics, and help you select the right specimens for your yard or landscape project.</p>\n      <p><strong>Main Location:</strong> {{RETAIL_STREET}}, Homestead, FL {{RETAIL_ZIP}}<br>\n      <strong>Hours:</strong> Monday–Saturday, 7:00 AM–5:00 PM; Sunday, 8:00 AM–4:00 PM</p>\n    </section>\n  <section class=\"container section\"><h2>Nursery photographs</h2><div class=\"cards gallery-grid\"><figure class=\"card\"><img src=\"/assets/images/nursery-01.jpg\" alt=\"Plants at the nursery\" width=\"180\" height=\"135\" loading=\"lazy\" decoding=\"async\"><figcaption>Plants at the nursery</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-02.jpg\" alt=\"Tropical plant selection\" width=\"180\" height=\"135\" loading=\"lazy\" decoding=\"async\"><figcaption>Tropical plant selection</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-03.jpg\" alt=\"Nursery plants and trees\" width=\"180\" height=\"135\" loading=\"lazy\" decoding=\"async\"><figcaption>Nursery plants and trees</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-04.jpg\" alt=\"Ornamental plants\" width=\"180\" height=\"135\" loading=\"lazy\" decoding=\"async\"><figcaption>Ornamental plants</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-05.jpg\" alt=\"Nursery plant varieties\" width=\"180\" height=\"135\" loading=\"lazy\" decoding=\"async\"><figcaption>Nursery plant varieties</figcaption></figure><figure class=\"card\"><img src=\"/assets/images/nursery-06.jpg\" alt=\"Plants at the nursery\" width=\"180\" height=\"135\" loading=\"lazy\" decoding=\"async\"><figcaption>Plants at the nursery</figcaption></figure></div></section></main>",
   "schema": [
     {
       "@context": "https://schema.org",
@@ -10,10 +10,6 @@
       "url": "https://www.machinnurseryfarms.com/",
       "logo": "https://www.machinnurseryfarms.com/assets/images/logo.png",
       "email": "{{EMAIL}}",
-      "sameAs": [
-        "https://www.facebook.com/MachinNurseryFarms",
-        "https://www.instagram.com/machin_nursery_farms"
-      ],
       "@id": "https://www.machinnurseryfarms.com/#organization"
     },
     {
@@ -22,21 +18,17 @@
       "@id": "https://www.machinnurseryfarms.com/#main-location",
       "name": "Machin Nursery Farms",
       "url": "https://www.machinnurseryfarms.com/",
-      "telephone": "+1-786-992-6153",
+      "telephone": "+{{RETAIL}}",
       "email": "{{EMAIL}}",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "30760 SW 212 Ave",
+        "streetAddress": "{{RETAIL_STREET}}",
         "addressLocality": "Homestead",
         "addressRegion": "FL",
-        "postalCode": "33030",
+        "postalCode": "{{RETAIL_ZIP}}",
         "addressCountry": "US"
       },
-      "openingHours": "Mo-Sa 07:00-17:00,Su 08:00-16:00",
-      "sameAs": [
-        "https://www.facebook.com/MachinNurseryFarms",
-        "https://www.instagram.com/machin_nursery_farms"
-      ]
+      "openingHours": "{{HOURS}}"
     },
     {
       "@context": "https://schema.org",
@@ -44,14 +36,14 @@
       "@id": "https://www.machinnurseryfarms.com/#branch-162nd",
       "name": "Machin Nursery Farms - SW 162nd Ave",
       "url": "https://www.machinnurseryfarms.com/contact.html",
-      "telephone": "+1-305-248-8791",
+      "telephone": "+{{WHOLESALE}}",
       "email": "{{EMAIL}}",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "26001 SW 162nd Ave",
+        "streetAddress": "{{WHOLESALE_STREET}}",
         "addressLocality": "Homestead",
         "addressRegion": "FL",
-        "postalCode": "33031",
+        "postalCode": "{{WHOLESALE_ZIP}}",
         "addressCountry": "US"
       },
       "branchOf": {
@@ -63,8 +55,8 @@
       "@type": "WebPage",
       "@id": "https://www.machinnurseryfarms.com/gallery.html#webpage",
       "url": "https://www.machinnurseryfarms.com/gallery.html",
-      "name": "Gallery | Machin Nursery Farms - Tropical Plants and Nursery",
-      "description": "Explore photos of tropical plants and nursery facilities at Machin Nursery Farms in Homestead, Florida. Contact us for plant availability.",
+      "name": "Nursery Photos | Homestead, FL",
+      "description": "See photos from Machin Nursery Farms in Homestead, FL. Call to check plant availability and plan your visit to the retail nursery.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://www.machinnurseryfarms.com/#organization"

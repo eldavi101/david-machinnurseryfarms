@@ -1,36 +1,19 @@
-document.documentElement.classList.add("js");
-
-// First-party counter: only our server receives an anonymous session ID.
-async function updateVisitCounter() {
-  const node = document.getElementById("visit-count");
-  if (!node) return;
-  const spanish = document.documentElement.lang === "es";
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 8000);
-  try {
-    let session;
-    try { session = sessionStorage.getItem("mnf:session"); } catch (_) { /* Storage may be blocked. */ }
-    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(session || "")) {
-      session = crypto.randomUUID();
-      try { sessionStorage.setItem("mnf:session", session); } catch (_) { /* Count per page if storage is blocked. */ }
-    }
-    // The server deduplicates this ID atomically, including retries after timeouts.
-    const response = await fetch("/api/visits", {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ session }),
-      credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", signal: controller.signal,
-    });
-    if (!response.ok) throw new Error("Counter unavailable");
-    const payload = await response.json();
-    const value = payload.count;
-    if (!Number.isSafeInteger(value) || value < 0) throw new Error("Invalid counter response");
-    node.textContent = new Intl.NumberFormat(spanish ? "es-US" : "en-US").format(value);
-  } catch (_) {
-    node.textContent = spanish ? "No disponible" : "Unavailable";
-  } finally {
-    clearTimeout(timeout);
-  }
+function measure(event) {
+  if (typeof window.gtag !== "function") return;
+  window.gtag("event", event, {
+    page_path: window.location.pathname,
+    language: document.documentElement.lang,
+  });
 }
-updateVisitCounter();
+
+document.addEventListener("click", event => {
+  const link = event.target.closest("a");
+  if (!link) return;
+  if (link.protocol === "tel:") measure(link.dataset.trade ? "click_call_wholesale" : "click_call_retail");
+  else if (link.protocol === "mailto:") measure("click_email");
+  else if (link.hostname === "wa.me") measure("click_whatsapp");
+  else if (link.hostname === "www.google.com" && link.pathname.startsWith("/maps")) measure("click_directions");
+});
 
 document.querySelectorAll("img[data-fallback-src]").forEach((image) => {
   image.addEventListener("error", () => {
@@ -75,12 +58,14 @@ if (inquiryForm) {
   inquiryForm.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!inquiryForm.reportValidity()) return;
+    measure("inquiry_prepared");
     const data = new FormData(inquiryForm);
     const spanish = document.documentElement.lang === "es";
     const message = [
       spanish ? "Consulta desde Machin Nursery Farms" : "Machin Nursery Farms website inquiry",
       `${spanish ? "Nombre" : "Name"}: ${data.get("name")}`,
-      `Email: ${data.get("email")}`,
+      ...(data.get("email") ? [`Email: ${data.get("email")}`] : []),
+      `${spanish ? "Ciudad" : "City"}: ${data.get("city")}`,
       `${spanish ? "Teléfono" : "Phone"}: ${data.get("phone") || "—"}`,
       `${spanish ? "Tipo" : "Type"}: ${data.get("type")}`,
       String(data.get("message")),

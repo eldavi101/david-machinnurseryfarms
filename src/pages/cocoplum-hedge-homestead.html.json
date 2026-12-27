@@ -1,0 +1,84 @@
+{
+  "title": "Cocoplum Hedges in Homestead, FL",
+  "description": "Planning a Cocoplum hedge in Homestead, FL? Compare mature size, spacing and care. Send your hedge length and city for current prices and availability.",
+  "main": "<main id=\"main-content\">\n<div class=\"container section\"><h1>Cocoplum Hedges in Homestead, FL</h1><p>Choose this Florida native for a rounded, salt-tolerant border. The coastal form stays lower than tree-form Clusia or Podocarpus. Inland Red Tip adds copper-red growth.</p><div class=\"hero-actions\"><a class=\"btn\" href=\"tel:+{{RETAIL}}\">{{CALL}} {{RETAIL_DISPLAY}}</a><a class=\"btn btn-secondary\" href=\"{{WA_LINK}}\">WhatsApp</a></div></div><section class=\"container section\"><h2>Mature size, light and water</h2><p>Coastal Chrysobalanus icaco (Horizontal) usually stays under 6 ft. Inland forms can reach 15–25 ft without trimming. Choose sun or light shade. Supplement rain for the first five to seven months. Once rooted, plants need little irrigation.</p><img src=\"/assets/images/cocoplum.webp\" alt=\"Cocoplum\" width=\"600\" height=\"800\" loading=\"lazy\"></section>\n<section class=\"container section\"><h2>Spacing and pruning</h2><p>Space hedge plants 36–50 inches apart, center to center. After the hedge fills in, trim two or three times a year. For a window border, specify the sill height when choosing between coastal and inland forms.</p><a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/shrubs/cocoplum/\">UF/IFAS · Cocoplum</a></section>\n<section class=\"container section\"><h2>Request a hedge quote</h2><p>Send the length of each run, target height, bed width, quantity if known and city. Ask for current sizes and prices.</p><a href=\"/contact.html\">Prepare inquiry</a></section>\n<section class=\"container section\"><h2>Privacy hedges</h2><div class=\"cards hedges\"><article class=\"card\"><img src=\"/assets/images/clusia.webp\" alt=\"Clusia\" width=\"600\" height=\"800\" loading=\"lazy\"><h3><a href=\"/clusia-hedge-homestead.html\">Clusia</a></h3><p>Broad leaves for a deep screen</p></article><article class=\"card\"><img src=\"/assets/images/podocarpus.webp\" alt=\"Podocarpus\" width=\"591\" height=\"373\" loading=\"lazy\"><h3><a href=\"/podocarpus-hedge-homestead.html\">Podocarpus</a></h3><p>Fine foliage for a clipped row</p></article><article class=\"card\"><img src=\"/assets/images/cocoplum.webp\" alt=\"Cocoplum\" width=\"600\" height=\"800\" loading=\"lazy\"><h3><a href=\"/cocoplum-hedge-homestead.html\">Cocoplum</a></h3><p>Low coastal or tall inland forms</p></article></div></section>\n</main>",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "logo": "https://www.machinnurseryfarms.com/assets/images/logo.png",
+      "email": "{{EMAIL}}",
+      "@id": "https://www.machinnurseryfarms.com/#organization"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#main-location",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "telephone": "+{{RETAIL}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{RETAIL_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{RETAIL_ZIP}}",
+        "addressCountry": "US"
+      },
+      "openingHours": "{{HOURS}}"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#branch-162nd",
+      "name": "Machin Nursery Farms - SW 162nd Ave",
+      "url": "https://www.machinnurseryfarms.com/contact.html",
+      "telephone": "+{{WHOLESALE}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{WHOLESALE_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{WHOLESALE_ZIP}}",
+        "addressCountry": "US"
+      },
+      "branchOf": {
+        "@id": "https://www.machinnurseryfarms.com/#main-location"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.machinnurseryfarms.com/cocoplum-hedge-homestead.html#webpage",
+      "url": "https://www.machinnurseryfarms.com/cocoplum-hedge-homestead.html",
+      "name": "Cocoplum Hedges in Homestead, FL",
+      "description": "Planning a Cocoplum hedge in Homestead, FL? Compare mature size, spacing and care. Send your hedge length and city for current prices and availability.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.machinnurseryfarms.com/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.machinnurseryfarms.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cocoplum",
+          "item": "https://www.machinnurseryfarms.com/cocoplum-hedge-homestead.html"
+        }
+      ]
+    }
+  ]
+}

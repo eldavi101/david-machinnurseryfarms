@@ -1,0 +1,84 @@
+{
+  "title": "Podocarpus Hedges in Homestead, FL",
+  "description": "Planning a Podocarpus hedge in Homestead, FL? Compare mature size, spacing and care. Send your hedge length and city for current prices and availability.",
+  "main": "<main id=\"main-content\">\n<div class=\"container section\"><h1>Podocarpus Hedges in Homestead, FL</h1><p>Fine leaves and upright branches suit a formal screen beside a drive. It gives a finer outline than broad-leaved Clusia and grows taller than coastal Cocoplum.</p><div class=\"hero-actions\"><a class=\"btn\" href=\"tel:+{{RETAIL}}\">{{CALL}} {{RETAIL_DISPLAY}}</a><a class=\"btn btn-secondary\" href=\"{{WA_LINK}}\">WhatsApp</a></div></div><section class=\"container section\"><h2>Mature size, light and water</h2><p>Podocarpus macrophyllus can reach 30–40 ft tall and 20–25 ft wide untrimmed. Check the cultivar for compact forms. Plant in sun or partial shade in draining soil. Water during establishment, then adjust for rainfall. Mature plants tolerate drought.</p><img src=\"/assets/images/podocarpus.webp\" alt=\"Podocarpus\" width=\"591\" height=\"373\" loading=\"lazy\"></section>\n<section class=\"container section\"><h2>Spacing and pruning</h2><p>For a straight row, mark equal centers along a string using the width of the chosen plants at the base. Allow extra room at driveway corners for sight lines. Prune the top slightly narrower than the base so lower foliage gets light.</p><a href=\"https://ask.ifas.ufl.edu/publication/ST495\">UF/IFAS · Podocarpus</a></section>\n<section class=\"container section\"><h2>Request a hedge quote</h2><p>Send the length of each run, target height, bed width, quantity if known and city. Ask for current sizes and prices.</p><a href=\"/contact.html\">Prepare inquiry</a></section>\n<section class=\"container section\"><h2>Privacy hedges</h2><div class=\"cards hedges\"><article class=\"card\"><img src=\"/assets/images/clusia.webp\" alt=\"Clusia\" width=\"600\" height=\"800\" loading=\"lazy\"><h3><a href=\"/clusia-hedge-homestead.html\">Clusia</a></h3><p>Broad leaves for a deep screen</p></article><article class=\"card\"><img src=\"/assets/images/podocarpus.webp\" alt=\"Podocarpus\" width=\"591\" height=\"373\" loading=\"lazy\"><h3><a href=\"/podocarpus-hedge-homestead.html\">Podocarpus</a></h3><p>Fine foliage for a clipped row</p></article><article class=\"card\"><img src=\"/assets/images/cocoplum.webp\" alt=\"Cocoplum\" width=\"600\" height=\"800\" loading=\"lazy\"><h3><a href=\"/cocoplum-hedge-homestead.html\">Cocoplum</a></h3><p>Low coastal or tall inland forms</p></article></div></section>\n</main>",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "logo": "https://www.machinnurseryfarms.com/assets/images/logo.png",
+      "email": "{{EMAIL}}",
+      "@id": "https://www.machinnurseryfarms.com/#organization"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#main-location",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "telephone": "+{{RETAIL}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{RETAIL_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{RETAIL_ZIP}}",
+        "addressCountry": "US"
+      },
+      "openingHours": "{{HOURS}}"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#branch-162nd",
+      "name": "Machin Nursery Farms - SW 162nd Ave",
+      "url": "https://www.machinnurseryfarms.com/contact.html",
+      "telephone": "+{{WHOLESALE}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{WHOLESALE_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{WHOLESALE_ZIP}}",
+        "addressCountry": "US"
+      },
+      "branchOf": {
+        "@id": "https://www.machinnurseryfarms.com/#main-location"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.machinnurseryfarms.com/podocarpus-hedge-homestead.html#webpage",
+      "url": "https://www.machinnurseryfarms.com/podocarpus-hedge-homestead.html",
+      "name": "Podocarpus Hedges in Homestead, FL",
+      "description": "Planning a Podocarpus hedge in Homestead, FL? Compare mature size, spacing and care. Send your hedge length and city for current prices and availability.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.machinnurseryfarms.com/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.machinnurseryfarms.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Podocarpus",
+          "item": "https://www.machinnurseryfarms.com/podocarpus-hedge-homestead.html"
+        }
+      ]
+    }
+  ]
+}

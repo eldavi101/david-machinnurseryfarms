@@ -1,0 +1,84 @@
+{
+  "title": "Vivero mayorista en Homestead, FL",
+  "description": "Paisajistas y contratistas en Homestead, FL pueden enviar listas para cotizar plantas al por mayor. Llama para confirmar tamaños, recogida y entrega.",
+  "main": "<main id=\"main-content\">\n<div class=\"container section\"><h1>Vivero mayorista en Homestead, FL</h1><p>Paisajistas y contratistas · Envía especies, tamaños, cantidades, ciudad y fecha deseada. Te confirmaremos precios y disponibilidad.</p><div class=\"hero-actions\"><a class=\"btn\" href=\"tel:+{{WHOLESALE}}\">{{CALL}} {{WHOLESALE_DISPLAY}}</a><a class=\"btn btn-secondary\" href=\"{{WA_LINK}}\">WhatsApp</a></div></div><section class=\"container section\"><h2>Envía la lista de plantas</h2><p>Usa una línea por planta con nombre botánico, variedad, tamaño solicitado y cantidad. Indica sustituciones aceptables y un teléfono. Adjunta la lista en WhatsApp o por correo.</p><a href=\"mailto:{{EMAIL}}\">{{EMAIL}}</a></section>\n<section class=\"container section\"><h2>Recogida mayorista</h2><a href=\"{{WHOLESALE_MAP}}\">{{WHOLESALE_ADDRESS}}</a><p>Antes de enviar el camión, llama para confirmar el pedido mínimo, la carga, el horario de recogida y la disponibilidad.</p></section>\n<section class=\"container section\"><h2>Entrega e instalación</h2><p>Envíanos la dirección, la lista de plantas y el ancho del portón. Revisaremos el acceso, las opciones de entrega, el costo de instalación y las fechas para tu proyecto.</p></section>\n</main>",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "logo": "https://www.machinnurseryfarms.com/assets/images/logo.png",
+      "email": "{{EMAIL}}",
+      "@id": "https://www.machinnurseryfarms.com/#organization"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#main-location",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "telephone": "+{{RETAIL}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{RETAIL_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{RETAIL_ZIP}}",
+        "addressCountry": "US"
+      },
+      "openingHours": "{{HOURS}}"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#branch-162nd",
+      "name": "Machin Nursery Farms - SW 162nd Ave",
+      "url": "https://www.machinnurseryfarms.com/contact.html",
+      "telephone": "+{{WHOLESALE}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{WHOLESALE_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{WHOLESALE_ZIP}}",
+        "addressCountry": "US"
+      },
+      "branchOf": {
+        "@id": "https://www.machinnurseryfarms.com/#main-location"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.machinnurseryfarms.com/es/vivero-mayorista-homestead.html#webpage",
+      "url": "https://www.machinnurseryfarms.com/es/vivero-mayorista-homestead.html",
+      "name": "Vivero mayorista en Homestead, FL",
+      "description": "Paisajistas y contratistas en Homestead, FL pueden enviar listas para cotizar plantas al por mayor. Llama para confirmar tamaños, recogida y entrega.",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://www.machinnurseryfarms.com/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.machinnurseryfarms.com/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Venta mayorista",
+          "item": "https://www.machinnurseryfarms.com/es/vivero-mayorista-homestead.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Wholesale Nursery in Homestead, FL",
+  "description": "Landscapers and contractors in Homestead, FL can send plant lists for wholesale pricing. Call to confirm sizes, pickup and delivery for your job.",
+  "main": "<main id=\"main-content\">\n<div class=\"container section\"><h1>Wholesale Nursery in Homestead, FL</h1><p>Landscapers and contractors · Send species, sizes, quantities, job city and target date. We’ll confirm pricing and availability.</p><div class=\"hero-actions\"><a class=\"btn\" href=\"tel:+{{WHOLESALE}}\">{{CALL}} {{WHOLESALE_DISPLAY}}</a><a class=\"btn btn-secondary\" href=\"{{WA_LINK}}\">WhatsApp</a></div></div><section class=\"container section\"><h2>Send a plant list</h2><p>Use one line per item with botanical name, cultivar, requested size and count. Mark acceptable substitutions and include a callback number. Attach the list in WhatsApp or email.</p><a href=\"mailto:{{EMAIL}}\">{{EMAIL}}</a></section>\n<section class=\"container section\"><h2>Wholesale pickup</h2><a href=\"{{WHOLESALE_MAP}}\">{{WHOLESALE_ADDRESS}}</a><p>Call before dispatching a truck to confirm minimum order, loading arrangements, pickup hours and availability.</p></section>\n<section class=\"container section\"><h2>Delivery and installation</h2><p>Send the address, plant list and gate width. We’ll check access, delivery options, installation costs and dates for your site.</p></section>\n</main>",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "logo": "https://www.machinnurseryfarms.com/assets/images/logo.png",
+      "email": "{{EMAIL}}",
+      "@id": "https://www.machinnurseryfarms.com/#organization"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#main-location",
+      "name": "Machin Nursery Farms",
+      "url": "https://www.machinnurseryfarms.com/",
+      "telephone": "+{{RETAIL}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{RETAIL_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{RETAIL_ZIP}}",
+        "addressCountry": "US"
+      },
+      "openingHours": "{{HOURS}}"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "@id": "https://www.machinnurseryfarms.com/#branch-162nd",
+      "name": "Machin Nursery Farms - SW 162nd Ave",
+      "url": "https://www.machinnurseryfarms.com/contact.html",
+      "telephone": "+{{WHOLESALE}}",
+      "email": "{{EMAIL}}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{WHOLESALE_STREET}}",
+        "addressLocality": "Homestead",
+        "addressRegion": "FL",
+        "postalCode": "{{WHOLESALE_ZIP}}",
+        "addressCountry": "US"
+      },
+      "branchOf": {
+        "@id": "https://www.machinnurseryfarms.com/#main-location"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.machinnurseryfarms.com/wholesale-nursery-homestead.html#webpage",
+      "url": "https://www.machinnurseryfarms.com/wholesale-nursery-homestead.html",
+      "name": "Wholesale Nursery in Homestead, FL",
+      "description": "Landscapers and contractors in Homestead, FL can send plant lists for wholesale pricing. Call to confirm sizes, pickup and delivery for your job.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.machinnurseryfarms.com/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.machinnurseryfarms.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Wholesale",
+          "item": "https://www.machinnurseryfarms.com/wholesale-nursery-homestead.html"
+        }
+      ]
+    }
+  ]
+}

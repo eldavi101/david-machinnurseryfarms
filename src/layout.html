@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="{{CSP}}">
   <meta name="referrer" content="no-referrer">
+  {{TRACKING}}
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{TITLE}}</title>
   <meta name="description" content="{{DESCRIPTION}}">
@@ -18,11 +19,10 @@
   <meta property="og:locale" content="{{OG_LOCALE}}">
   <meta property="og:locale:alternate" content="{{OG_ALTERNATE}}">
   <meta property="og:url" content="{{CANONICAL}}">
-  <meta property="og:image" content="{{BASE}}/assets/images/logo.png">
+  <meta property="og:image" content="{{BASE}}/assets/images/share.jpg">
   <link rel="icon" href="/assets/images/logo.png" type="image/png">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/main.css?v={{STYLE_VERSION}}" integrity="{{STYLE_HASH}}" crossorigin="anonymous">
-  {{TRACKING}}
   {{SCHEMA}}
 </head>
 <body>
@@ -30,6 +30,7 @@
   <header class="site-header">
     <div class="container topbar">
       <a class="brand" href="{{HOME}}"><img src="/assets/images/logo.png" alt="Machin Nursery Farms" width="56" height="56"><span>Machin Nursery Farms</span></a>
+      <a class="header-phone" href="tel:+{{RETAIL}}">{{RETAIL_DISPLAY}}</a>
       <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">{{MENU}}</button>
       <nav id="site-nav" class="site-nav" aria-label="{{MENU}}">{{NAV}}</nav>
     </div>
@@ -37,13 +38,13 @@
   {{MAIN}}
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div><h3>Machin Nursery Farms</h3><p>30760 SW 212 Ave, Homestead, FL 33030</p><p>26001 SW 162nd Ave, Homestead, FL 33031</p></div>
-      <div><h3>{{CONTACT_LABEL}}</h3><p><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p><p><a href="tel:+17869926153">+1 (786) 992-6153</a></p><p><a href="tel:+13052488791">+1 (305) 248-8791</a></p><p><a href="https://wa.me/{{WHATSAPP}}" target="_blank" rel="noopener noreferrer">{{CTA}}</a></p></div>
-      <div><h3>{{PRIVACY_LABEL}}</h3><p><a href="{{PRIVACY}}">{{PRIVACY_LABEL}}</a></p><p><a href="/llms.txt">llms.txt</a></p><p><a href="/llms-full.txt">llms-full.txt</a></p></div>
+      <div><h3>{{SHOP}}</h3><p>{{RETAIL_ADDRESS}}</p><a href="tel:+{{RETAIL}}">{{RETAIL_DISPLAY}}</a></div>
+      <div><h3>{{TRADE}}</h3><p>{{WHOLESALE_ADDRESS}}</p><a href="tel:+{{WHOLESALE}}">{{WHOLESALE_DISPLAY}}</a></div>
+      <div><h3>{{CONTACT_LABEL}}</h3><p><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p><a href="{{WA_LINK}}">WhatsApp</a> · <a href="{{PRIVACY}}">{{PRIVACY_LABEL}}</a></div>
     </div>
-    <div class="container legal"><p><span id="year">{{YEAR}}</span> Machin Nursery Farms. {{RIGHTS}}</p><p class="visit-counter" title="{{VISITS_HELP}}">{{VISITS_LABEL}}: <span id="visit-count" role="status">{{VISITS_STATUS}}</span></p><noscript><p>JavaScript is required to count visits. Se necesita JavaScript para contar visitas.</p></noscript></div>
+    <div class="container legal"><p><span id="year">{{YEAR}}</span> Machin Nursery Farms. {{RIGHTS}}</p></div>
   </footer>
-  <a class="contact-float" href="{{CONTACT}}">{{CONTACT_LABEL}}</a>
+  <div class="quick"><a href="tel:+{{RETAIL}}">{{CALL}}</a><a href="{{WA_LINK}}">WhatsApp</a><a href="{{RETAIL_MAP}}">{{DIRECTIONS}}</a></div>
   {{ASSISTANT}}
   <script src="/assistant.js?v={{ASSISTANT_VERSION}}" integrity="{{ASSISTANT_HASH}}" crossorigin="anonymous" defer></script>
   <script src="/main.js?v={{SCRIPT_VERSION}}" integrity="{{SCRIPT_HASH}}" crossorigin="anonymous" defer></script>
