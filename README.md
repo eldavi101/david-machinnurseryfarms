@@ -19,7 +19,7 @@ Abrir http://localhost:8001. El servidor local sirve únicamente `dist/`, con re
 
 ## Estructura y edición
 
-- `src/pages/`: contenido, títulos, descripciones y JSON-LD de las 14 páginas; `main` contiene el cuerpo HTML.
+- `src/pages/`: contenido, títulos, descripciones y JSON-LD de las 22 páginas; `main` contiene el cuerpo HTML.
 - `src/layout.html`: plantilla compartida de cabecera, navegación y pie.
 - `config/site.json`: dominio, correo, WhatsApp y medición opcional.
 - `main.css`, `main.js`: estilos y comportamiento compartidos.
@@ -32,15 +32,15 @@ Editar las fuentes y regenerar con `python scripts/build.py`. Guardar también l
 
 ## Consultas y privacidad
 
-El formulario valida datos y prepara el mensaje para WhatsApp o correo. El visitante debe completar el envío en su aplicación. No hay envío automático, confirmación de entrega, almacenamiento de leads, CRM ni IA generativa.
+El formulario exige teléfono y ciudad, acepta correo opcional y prepara el mensaje para WhatsApp o correo. El visitante debe completar el envío en su aplicación. No hay envío automático, confirmación de entrega, almacenamiento de leads, CRM ni IA generativa.
 
 El correo configurado es `machindavid2@gmail.com`, el destino ya utilizado en la versión remota anterior. Los buzones del dominio no están verificados. Si se cambia el correo, actualizar `config/site.json`, los datos estructurados y el contenido editorial.
 
 Las fotografías se sirven localmente y las fuentes son del sistema. Las aplicaciones de WhatsApp y correo tienen sus propias políticas. No guardar contraseñas, tokens privados ni datos de clientes en Git.
 
-## Analytics y Bing
+## Analytics, Search Console y Bing
 
-Desactivados por defecto. Configurar `analytics_id` con un ID GA4 real y `bing_verification` con el token público real de verificación. Regenerar y revisar la política de privacidad y requisitos de consentimiento antes de publicar. No se incluyen identificadores ficticios.
+Desactivados por defecto. Configurar `analytics_id` con un ID GA4 real y `google_verification` (Search Console) o `bing_verification` con el token público real de verificación. Regenerar y revisar la política de privacidad y requisitos de consentimiento antes de publicar. No se incluyen identificadores ficticios.
 
 ## GitHub y hosting
 
@@ -70,9 +70,13 @@ Las pruebas comprueban títulos/descripciones únicos, robots/noindex, canónica
 
 `edge/` contiene una capa opcional de alojamiento con las nueve cabeceras HTTP solicitadas. Está probada localmente; no se activa al hacer push a GitHub Pages. Ver [activación de la capa de seguridad](edge/README.md). Pages ya está configurado para publicar mediante Actions; el despliegue sigue siendo manual.
 
-## Contador de visitas
+## Contacto y medición
 
-Contador propio con API en `/api/visits` y almacenamiento SQLite persistente. No usa proveedores de medición, cuentas ni tokens. Ejecutar `python scripts/package_site.py` y `python scripts/serve.py --port 8002` para probarlo. GitHub Pages no puede ejecutar este backend: el dominio necesita un servidor con Python y almacenamiento persistente. Ver [ejecución, alojamiento y privacidad](docs/visit-counter.md). Pruebas: `node --test tests/visits.test.cjs` y `python -m unittest discover -s tests -p 'test_*.py'`.
+`config/site.json` contiene las sedes retail y wholesale. El número minorista también recibe WhatsApp. Las guías bilingües de Clusia, Podocarpus, Cocoplum y venta mayorista se enlazan desde Inicio, Plantas y Servicios, fuera del menú. Mantener los horarios visibles sincronizados con el horario estructurado y revisar Machi y llms al cambiar datos.
+
+Con GA4 configurado, main.js registra click_call_retail, click_call_wholesale, click_whatsapp, click_directions, click_email e inquiry_prepared con ruta e idioma. Preparar una consulta no acredita un envío. Desactivar la medición automática de clics salientes e interacciones de formulario en la propiedad para evitar capturar enlaces con mensajes. No activar sin revisar privacidad y consentimiento.
+
+El sitio público dejó de llamar a /api/visits. Se conserva el backend opcional de Python y SQLite y sus pruebas en tests/test_visits.py.
 
 ## Machi y auditoría SEO/IA (12 de noviembre de 2026)
 

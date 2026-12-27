@@ -113,3 +113,7 @@ Comprobadas 14 páginas, contenido estático, enlaces/anchors, navegación, tít
 El encargo autoriza commit, push y publicación. Pages está configurado para Actions; el workflow deploy es manual, de modo que además del push se debe ejecutar y verificar ese workflow. No se cambian DNS, perfiles, cuentas, VPS ni servicios pagados. Pendientes de información: precios, stock, pedidos mínimos, cobertura/fechas, condiciones, reseñas, fotos identificadas y perfiles. Pendiente de acceso: Search Console, Bing, analítica y cualquier backend público del contador. No se promete visibilidad, posiciones o recomendaciones.
 
 Supuestos: fuentes y configuración del vivero como datos declarados; compradores minoristas y mayoristas como prioridad; ambos idiomas conservados; ayuda local sin modelo como en Machin Solutions; no se mezclan entidades o datos comerciales de los dos negocios.
+
+## Actualización del 27 de diciembre de 2026
+
+El encargo de conversión amplía el sitio a 22 páginas. Las guías de Clusia, Podocarpus y Cocoplum en inglés y español distinguen porte, luz, riego, separación y poda con fuentes de UF/IFAS. La guía mayorista explica cotización, recogida y entrega. Estas ocho rutas tienen contenido propio y enlaces desde Inicio, Plantas y Servicios. No se crearon variantes por ciudad ni ofertas sin datos confirmados. Facebook e Instagram quedan pendientes de validación antes de incluirlos en sameAs.
